@@ -1,4 +1,4 @@
-# Rust Canister Development Kit
+ # Rust Canister Development Kit
 
 [![Documentation](https://docs.rs/ic-cdk/badge.svg)](https://docs.rs/ic-cdk/)
 [![Crates.io](https://img.shields.io/crates/v/ic-cdk.svg)](https://crates.io/crates/ic-cdk)
